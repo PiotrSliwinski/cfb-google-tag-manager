@@ -1,2 +1,17 @@
-# Environment files contain secrets and must not be committed.
+# Secrets
 config/env.yaml
+config/gtm.yaml
+config/credentials.json
+config/client_secrets.json
+config/service-account.json
+.env
+
+# Local API snapshots can contain access-token variables.
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/

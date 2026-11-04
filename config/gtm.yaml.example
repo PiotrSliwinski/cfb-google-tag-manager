@@ -1,0 +1,34 @@
+# GTM API Configuration
+# Copy this to gtm.yaml and fill in your values
+
+# GTM Account & Container IDs
+# Find these in GTM Admin > Account Settings and Container Settings
+account_id: "6227971986"
+
+# Client-side container: clinicaferreiraborges.pt (Web)
+client_container_id: "XXXXXXXXXX"
+client_container_public_id: "GTM-KR7TZT9G"
+
+# Server-side container: clinicaferreiraborges.pt (Server)
+server_container_id: "XXXXXXXXXX"
+server_container_public_id: "GTM-P68DQPCT"
+
+# GA4 Measurement ID
+ga4_measurement_id: "G-XXXXXXXXXX"
+
+# Google Ads Conversion IDs
+# Get these from Google Ads > Tools > Conversions > Details
+google_ads_conversion_id: "AW-XXXXXXXXX"
+google_ads_conversion_label_booking: "XXXXXXXXXXX"
+google_ads_conversion_label_lead: "XXXXXXXXXXX"
+google_ads_conversion_label_phone_call: "XXXXXXXXXXX"
+google_ads_conversion_label_directions: "XXXXXXXXXXX"
+
+# Meta Pixel ID (managed via GTM)
+meta_pixel_id: "1276190730715371"
+
+# Authentication: either service_account_path OR client_secrets_path
+# Service account (recommended for automation):
+service_account_path: "config/service-account.json"
+# OAuth client secrets (interactive):
+# client_secrets_path: "config/client_secrets.json"
