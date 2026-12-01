@@ -133,7 +133,7 @@ cfb-google-tag-manager/
 |------|---------|
 | `cfb-website-v3` | Next.js website (loads GTM, consent mode) |
 | `cfb-booking-08` | Booking widget (fires all analytics events) |
-| `cfb-google-ads` | Google Ads campaign IaC (YAML → API sync) |
+| `cfb-marketing` | Google Ads campaign IaC (YAML → API sync, under `google/`), with Meta, TikTok and the creative library |
 | `cfb-google-tag-manager` | This repo (GTM configuration + server deployment) |
 
 All repos are siblings in the same parent directory.
@@ -168,7 +168,7 @@ python scripts/cleanup.py
 
 ## Authentication
 
-Uses OAuth 2.0 with refresh token (same Google Cloud project as cfb-google-ads).
+Uses OAuth 2.0 with refresh token (same Google Cloud project as cfb-marketing's Google Ads tooling).
 The refresh token is stored in `config/gtm.yaml` (gitignored).
 
 To regenerate:

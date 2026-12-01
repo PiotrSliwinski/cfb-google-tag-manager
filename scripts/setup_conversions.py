@@ -3,7 +3,7 @@
 Set Up Google Ads Conversion Actions + Update GTM Config
 
 This script:
-  1. Connects to Google Ads API (using cfb-google-ads credentials)
+  1. Connects to Google Ads API (using cfb-marketing's Google Ads credentials)
   2. Creates two conversion actions:
      - "Booking Completed" (purchase event) — primary conversion
      - "Lead Captured" (conversion event)  — secondary conversion
@@ -27,14 +27,14 @@ from rich.panel import Panel
 console = Console()
 
 # Google Ads config from sibling repo
-ADS_CONFIG_PATH = Path(__file__).parent.parent.parent / "cfb-google-ads" / "config" / "google-ads.yaml"
+ADS_CONFIG_PATH = Path(__file__).parent.parent.parent / "cfb-marketing" / "secrets" / "google-ads.yaml"
 
 
 def get_ads_client():
     from google.ads.googleads.client import GoogleAdsClient
     if not ADS_CONFIG_PATH.exists():
         console.print(f"[red]Google Ads config not found:[/red] {ADS_CONFIG_PATH}")
-        console.print("[dim]Expected cfb-google-ads to be a sibling directory[/dim]")
+        console.print("[dim]Expected cfb-marketing to be a sibling directory[/dim]")
         sys.exit(1)
     return GoogleAdsClient.load_from_storage(str(ADS_CONFIG_PATH))
 

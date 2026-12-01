@@ -4,7 +4,7 @@ import sys, re
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent.parent))
 
-ADS_CONFIG_PATH = Path(__file__).parent.parent.parent / "cfb-google-ads" / "config" / "google-ads.yaml"
+ADS_CONFIG_PATH = Path(__file__).parent.parent.parent / "cfb-marketing" / "secrets" / "google-ads.yaml"
 
 from google.ads.googleads.client import GoogleAdsClient
 import yaml

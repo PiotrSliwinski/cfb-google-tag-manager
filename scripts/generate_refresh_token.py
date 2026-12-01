@@ -2,7 +2,7 @@
 """
 Generate OAuth Refresh Token for GTM API
 
-Uses the same Google Cloud OAuth client as cfb-google-ads.
+Uses the same Google Cloud OAuth client as cfb-marketing (Google Ads).
 Opens a browser for user consent, then saves the refresh token to config/gtm.yaml.
 
 Usage:

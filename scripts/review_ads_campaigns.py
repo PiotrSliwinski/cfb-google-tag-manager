@@ -3,7 +3,7 @@
 Review Google Ads Campaigns vs GTM Event Configuration
 
 Cross-references:
-  1. Campaigns defined in cfb-google-ads/campaigns/*.yaml
+  1. Campaigns defined in cfb-marketing/google/ads/campaigns/*.yaml
   2. Events tracked by cfb-booking-08 (booking widget)
   3. GTM tags/triggers configured (or planned) in this repo
 
@@ -24,17 +24,17 @@ from rich.panel import Panel
 console = Console()
 
 # Paths (adjust if needed)
-ADS_CAMPAIGNS_DIR = Path(__file__).parent.parent.parent / "cfb-google-ads" / "campaigns"
+ADS_CAMPAIGNS_DIR = Path(__file__).parent.parent.parent / "cfb-marketing" / "google" / "ads" / "campaigns"
 
 
 def load_campaigns() -> list[dict]:
-    """Load all campaign YAML files from cfb-google-ads."""
+    """Load all Google Ads campaign YAML files from cfb-marketing."""
     campaigns = []
 
     if not ADS_CAMPAIGNS_DIR.exists():
         console.print(f"[red]Campaign directory not found:[/red] {ADS_CAMPAIGNS_DIR}")
         console.print(
-            "[dim]Expected cfb-google-ads repo to be a sibling of cfb-google-tag-manager[/dim]"
+            "[dim]Expected cfb-marketing repo to be a sibling of cfb-google-tag-manager[/dim]"
         )
         return campaigns
 
